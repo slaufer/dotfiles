@@ -131,7 +131,11 @@ else " console stuff
 
 	" if we can have lots of colors, switch to VEXING
 	if &t_Co >= 256
-		color vexing
+    if $REDS == '1'
+      color vexing-reds
+    else
+  		color vexing
+    endif
 	endif
 
 	behave xterm

@@ -57,6 +57,7 @@ alias nohist='export OLDHISTFILE="$HISTFILE"; export HISTFILE='
 alias yeshist='export HISTFILE="$OLDHISTFILE"'
 alias ffpp='ffplay -autoexit -nodisp -v quiet'
 alias startx='exec `which startx`'
+alias freehand='docker run --rm -it -v "$PWD":/work -e OPENROUTER_API_KEY freehand --provider openai-chat --api-base https://openrouter.ai/api/v1 --api-key-env OPENROUTER_API_KEY --model anthropic/claude-opus-5.5'
 
 if command -v xsel > /dev/null; then
   alias cb="xsel -ib"
@@ -81,3 +82,5 @@ export PATH="/home/slaufer/.npm-global/bin:$PATH"
 cache_in_tmp.sh > /dev/null
 
 source ~/repos/reds/bash/reds.sh
+#. "/home/slaufer/.deno/env"
+#source /home/slaufer/.local/share/bash-completion/completions/deno.bash

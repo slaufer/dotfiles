@@ -8,8 +8,8 @@ xrandr \
     --mode 1920x1080 \
     --rate 144 \
     --right-of DP-2 \
-  --output DP-0 \
     --primary \
+  --output DP-0 \
     --mode 1920x1080 \
     --rate 144 \
     --right-of DP-4 \
